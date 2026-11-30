@@ -1,20 +1,21 @@
-# Jalal Hazi Miah
+<br>
+<div align="center">
 
-**CS | Full Stack Developer**
+[![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jalaisitu&theme=github_dark)](https://github.com/jalaisitu)
 
-Computer Science student and full-stack developer. I design and build web and mobile applications end to end: data model, REST API, web back-office and mobile app, with automated tests and clear documentation.
+</div>
 
-I have also built AI prototypes in team hackathons: Swiss AI Weeks 2026 and FME Datathon 2026.
+# Hi there!
 
-## Now
+- 👋 Hi, I'm **Jalal Hazi Miah**, a Computer Science student and **full-stack developer**.
+- 💼 Currently doing a **full-stack internship**, building a gym management platform: REST API, web back-office and mobile apps for clients and trainers.
+- 🤖 I build AI prototypes in team hackathons: **Swiss AI Weeks 2026** and **FME Datathon 2026**.
+- 🔐 I work on security labs too: FTP service hardening with Metasploit and SQL injection analysis.
+- 📫 You can reach me here:
+  - E-mail: [jalailsahakter@gmail.com](mailto:jalailsahakter@gmail.com)
+  - LinkedIn: [Jalal Hazi Miah](https://www.linkedin.com/in/jalal-hazi-miah-619590335/)
 
-**Full-stack internship · Gym management platform (2026)**
-
-A system for gyms with several locations. It has a back-office for reception and admin staff, a REST API, and mobile apps for clients and trainers. It covers scheduling, client records, payments, staff time tracking and client account activation.
-
-`Node.js` `TypeScript` `PostgreSQL` `Prisma` `React Native (Expo)` `Automated testing`
-
-*The code is private.*
+<br>
 
 ## Projects
 
@@ -24,22 +25,24 @@ A system for gyms with several locations. It has a back-office for reception and
 | Cangur | Team project, FME Datathon 2026. An offline AI maths tutor on Arduino UNO Q that guides students step by step. Presented to the jury. | Arduino UNO Q · Local AI |
 | [Image Classifier](https://github.com/jalaisitu/image-classifier-tensorflowjs) | Individual research project (Treball de Recerca, 2024–2025). Classifies images in the browser and shows how confident the model is. | JavaScript · TensorFlow.js · Transformers.js |
 | [Portfolio](https://github.com/jalaisitu/Portfolio) | My portfolio: technical case studies, light and dark themes, accessible navigation and a local chatbot with tests. | React · Vite · CSS |
+| Gym management platform | Full-stack internship (2026). Multi-location scheduling, client records, payments, staff time tracking and client account activation, with automated tests. *Private code.* | Node.js · TypeScript · PostgreSQL · React Native |
 
-## Security labs
+## Current stack
 
-- **FTP service security** with Metasploit Framework (msfconsole): analysis and hardening recommendations.
-- **SQL injection analysis** in a training application: impact on data access and input validation as a defence.
+| Category | Stack |
+|--:|:---:|
+| Languages | ![JavaScript](https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white) |
+| Frontend & Mobile | ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) |
+| Backend & Databases | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) |
+| AI & Data | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) |
+| Security | ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white) |
+| Version Control | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
 
-## Tools
+> **Note:** This list is not exhaustive and I'm always learning new technologies. Feel free to ask me about my current stack.
 
-**Frontend** · HTML · CSS · JavaScript · TypeScript · React · React Native
+<br>
+<div align="right">
 
-**Backend and data** · Node.js · PostgreSQL · Prisma · SQL · Python
+![Views](https://hits.dwyl.com/jalaisitu/jalaisitu.svg?style=flat)
 
-**AI and data science** · TensorFlow · pandas · NumPy
-
-**Workflow** · Git · GitHub · pull requests and code review · automated tests
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/jalal-hazi-miah-619590335/) · [jalailsahakter@gmail.com](mailto:jalailsahakter@gmail.com)
+</div>
