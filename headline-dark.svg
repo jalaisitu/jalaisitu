@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="44" viewBox="0 0 680 44" role="img" aria-label="Full-stack developer · CS student | Database → API → Web → Mobile | App screens 20× faster · load-tested for 5,000+ users | AI hackathons · Swiss AI Weeks 2026 · FME Datathon 2026">
+  <title>Full-stack developer · CS student | Database → API → Web → Mobile | App screens 20× faster · load-tested for 5,000+ users | AI hackathons · Swiss AI Weeks 2026 · FME Datathon 2026</title>
+  <style>
+    text { font: 600 21px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; opacity: 0; }
+    .l { animation: cycle 12s infinite; }
+    .bar { fill: #58a6ff; animation: grow 3s linear infinite; transform-origin: left; }
+    @keyframes cycle {
+      0%   { opacity: 0; transform: translateY(8px); }
+      4%   { opacity: 1; transform: translateY(0); }
+      21%  { opacity: 1; transform: translateY(0); }
+      25%  { opacity: 0; transform: translateY(-8px); }
+      100% { opacity: 0; transform: translateY(-8px); }
+    }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) {
+      .l, .bar { animation: none; }
+      .l:first-of-type { opacity: 1; }
+    }
+  </style>
+  <text class="l" x="2" y="31" style="animation-delay:0s">Full-stack developer · CS student</text>
+  <text class="l" x="2" y="31" style="animation-delay:3s">Database → API → Web → Mobile</text>
+  <text class="l" x="2" y="31" style="animation-delay:6s">App screens 20× faster · load-tested for 5,000+ users</text>
+  <text class="l" x="2" y="31" style="animation-delay:9s">AI hackathons · Swiss AI Weeks 2026 · FME Datathon 2026</text>
+  <rect class="bar" x="2" y="40" width="120" height="2" rx="1"/>
+</svg>
