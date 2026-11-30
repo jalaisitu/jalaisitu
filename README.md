@@ -2,7 +2,9 @@
 
 **CS | Full Stack Developer**
 
-I build web applications end to end: database and API, web interfaces and mobile apps, with automated tests and documentation. I also enjoy AI prototypes and have taken part in two hackathons with them.
+Computer Science student and full-stack developer. I design and build web and mobile applications end to end: data model, REST API, web back-office and mobile app, with automated tests and clear documentation.
+
+I have also built AI prototypes in team hackathons: Swiss AI Weeks 2026 and FME Datathon 2026.
 
 ## Now
 
