@@ -1,5 +1,9 @@
 ## Jalal Hazi Miah
-### Full-stack developer · CS student
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./headline-dark.svg">
+  <img src="./headline-light.svg" alt="Full-stack developer · CS student">
+</picture>
 
 > I turn ideas into working products: database, API, web and mobile.\
 > I ship with tests, document the limits, and only claim what I can show.
