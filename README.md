@@ -1,8 +1,8 @@
 <p>
 <a href="https://jalaisitu.github.io/Portfolio/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <img src="./assets/banner-light.svg" width="100%" alt="Jalal Hazi Miah. Full stack developer.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-name-dark.svg">
+    <img src="./assets/banner-name-light.svg" width="100%" alt="Jalal Hazi Miah. Full stack developer.">
   </picture>
 </a>
 </p>
