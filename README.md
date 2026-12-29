@@ -1,87 +1,92 @@
-## Jalal Hazi Miah
+<p>
+<a href="https://jalaisitu.github.io/Portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <img src="./assets/banner-light.svg" width="100%" alt="Jalal Hazi Miah. Full stack developer. Ideas that work.">
+  </picture>
+</a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./headline-dark.svg">
-  <img src="./headline-light.svg" alt="Full-stack developer · CS student">
-</picture>
+I'm a CS student in Barcelona, working as a full stack intern. I build the whole path: database, API, web and mobile. I ship with tests and only claim what I can show.
 
-> I turn ideas into working products: database, API, web and mobile.\
-> I ship with tests, document the limits, and only claim what I can show.
+**[See my portfolio](https://jalaisitu.github.io/Portfolio/)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/jalal-hazi-miah-619590335/)** &nbsp;&nbsp; **[Email me](mailto:jalailsahakter@gmail.com)**
 
-**Now:** full-stack intern on a gym platform with several locations\
-**Built with the team:** web back-office · 2 mobile apps · 360+ automated tests\
-**Hackathons:** Swiss AI Weeks 2026 · FME Datathon 2026
+## What I'm working on
 
----
+**A management platform for a gym with several locations.** Reception, trainers and clients share one system: a web back-office, a REST API and mobile apps. I build the mobile apps and share the web and server work with the team.
 
-### What I've built
-*Click a project to see the details.*
+- Load testing for 5,000+ app users found the bottlenecks, and client screens went from **5.8 s to 0.3 s**.
+- **360+ automated tests** cover the platform.
+- The code is private, so there is no repository to link.
+
+## Projects you can try
+
+<a href="https://sodreams.github.io/maratox-scheduler/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hilvan-dark.webp">
+    <img src="./assets/hilvan-light.webp" width="100%" alt="Hilván dashboard: 14 of 14 participants scheduled, no protocol rules broken, 24% fewer hospital days and 32% less waiting.">
+  </picture>
+</a>
+
+### Hilván
+
+A clinical trial scheduler. When a scanner breaks down or someone can't come, it proposes a new plan, checks it against the protocol and leaves the decision to a person. On the demo's synthetic data, participants spend **24% fewer days at the hospital** than when each test takes the first free slot.
+
+Team project for bitsxLaMarató 2026. I wrote the coordinator tools, the data importer and the local web interface, in Python and JavaScript.
+
+**[Open the demo](https://sodreams.github.io/maratox-scheduler/)** &nbsp;&nbsp; [View&nbsp;the&nbsp;code](https://github.com/sOdreams/maratox-scheduler)
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jalaisitu.github.io/Portfolio/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.webp">
+          <img src="./assets/portfolio-light.webp" width="100%" alt="Home page of my portfolio, with my name beside an ink illustration of a samurai.">
+        </picture>
+      </a>
+      <h3>Portfolio</h3>
+      <p>My case studies in four languages, with light and dark themes and full keyboard navigation. Built with React and Vite.</p>
+      <p><b><a href="https://jalaisitu.github.io/Portfolio/">Open the site</a></b> &nbsp;&nbsp; <a href="https://github.com/jalaisitu/Portfolio">View&nbsp;the&nbsp;code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jalaisitu.github.io/image-classifier-tensorflowjs/">
+        <img src="./assets/classifier.webp" width="100%" alt="Image Classifier page, with a form to choose a photo and classify it.">
+      </a>
+      <h3>Image Classifier</h3>
+      <p>Pick a photo and see what the model thinks it is, and how sure it is. Your image never leaves the browser. Built with JavaScript and Transformers.js.</p>
+      <p><b><a href="https://jalaisitu.github.io/image-classifier-tensorflowjs/">Open the demo</a></b> &nbsp;&nbsp; <a href="https://github.com/jalaisitu/image-classifier-tensorflowjs">View&nbsp;the&nbsp;code</a></p>
+    </td>
+  </tr>
+</table>
+
+## More from hackathons
 
 <details>
-<summary><b>Gym management platform</b> · app screens <b>20× faster</b>, ready for <b>5,000+</b> app users · <i>internship, 2026</i></summary>
+<summary><b>AI Support Agent</b>, a copilot for IT service desks (Swiss AI Weeks 2026)</summary>
+<br>
 
-- **Problem:** a gym network needs one system for reception, trainers and clients, across several locations.
-- **What we built:** web back-office, REST API, and mobile apps for clients and trainers. It covers scheduling, payments, staff time tracking and client sign-up by QR.
-- **Result:** load testing found the bottlenecks. Client screens went from 5.8 s to 0.3 s, with 360+ automated tests.
-- **Stack:** Node.js · TypeScript · PostgreSQL · Prisma · React Native. *The code is private.*
+It sorts support tickets, finds similar past cases and drafts an answer that a person approves or edits. I took part in a three-person team on the Swiss Life challenge. Built with React, TypeScript, FastAPI and RAG.
+
+[View&nbsp;the&nbsp;code](https://github.com/sOdreams/swiss-AI-Support-forOperational-Service-Desk)
 
 </details>
 
 <details>
-<summary><b>AI Support Agent</b> · AI copilot for IT service desks · <i>Swiss AI Weeks 2026, team</i></summary>
+<summary><b>Cangur</b>, an offline maths tutor on an Arduino (FME Datathon 2026)</summary>
+<br>
 
-- **Problem:** support teams lose time classifying tickets and searching for past solutions.
-- **What we built:** ticket triage, retrieval of similar past cases and AI-drafted answers. A human approves or edits every suggestion.
-- **Stack:** React · TypeScript · FastAPI · RAG · [repository](https://github.com/sOdreams/swiss-AI-Support-forOperational-Service-Desk)
+It runs AI locally on an Arduino UNO Q and gives students hints step by step, with no internet connection. I worked on the prototype with Team Resolva and helped prepare the presentation for the jury.
 
-</details>
-
-<details>
-<summary><b>Cangur</b> · offline AI maths tutor on an Arduino · <i>FME Datathon 2026, team</i></summary>
-
-- **Problem:** students need step-by-step help with maths, even without an internet connection.
-- **What we built:** a tutor prototype on Arduino UNO Q that runs AI locally and gives hints.
-- **Result:** presented to the Datathon jury.
+[See the presentation (PDF)](https://jalaisitu.github.io/Portfolio/cangur-presentation.pdf)
 
 </details>
 
-<details>
-<summary><b>Image Classifier</b> · AI in the browser that shows how sure it is · <i>research project, solo</i></summary>
+## What I work with
 
-- **Problem:** people trust AI predictions without knowing how confident the model is.
-- **What I built:** a browser app that classifies images and shows a confidence score for each answer. The images never leave the device.
-- **Stack:** JavaScript · TensorFlow.js · Transformers.js · [repository](https://github.com/jalaisitu/image-classifier-tensorflowjs)
-
-</details>
-
-<details>
-<summary><b>Portfolio</b> · accessible React site with a tested chatbot · <i>personal</i></summary>
-
-- **What I built:** case studies of my work, light and dark themes, keyboard navigation, and a chatbot that answers questions about me without any external API.
-- **Stack:** React · Vite · CSS · [repository](https://github.com/jalaisitu/Portfolio)
-
-</details>
-
----
-
-### Quick questions
-
-<details>
-<summary><b>How do you work?</b></summary>
-
-I write tests with my features, send changes through pull requests, and document what a project doesn't do yet. In team projects I keep my contribution separate from the team's.
-
-</details>
-
-<details>
-<summary><b>What was your role in the hackathons?</b></summary>
-
-At Swiss AI Weeks I was one of a three-person team working on the Swiss Life challenge. At the FME Datathon I worked with Team Resolva on the Cangur prototype and helped prepare the presentation for the jury.
-
-</details>
-
----
-
-**Stack:** `TypeScript` `JavaScript` `Python` `React` `React Native` `Node.js` `PostgreSQL` `Prisma` `TensorFlow` `Git`
-
-**Let's talk:** [LinkedIn](https://www.linkedin.com/in/jalal-hazi-miah-619590335/) · [jalailsahakter@gmail.com](mailto:jalailsahakter@gmail.com)
+<table>
+  <tr><th align="left">Web and mobile</th><td>TypeScript, JavaScript, React, React Native, Expo</td></tr>
+  <tr><th align="left">Server and data</th><td>Node.js, PostgreSQL, Prisma, Python, FastAPI</td></tr>
+  <tr><th align="left">AI</th><td>TensorFlow.js, Transformers.js, RAG</td></tr>
+  <tr><th align="left">Tools</th><td>Git, Docker</td></tr>
+</table>
