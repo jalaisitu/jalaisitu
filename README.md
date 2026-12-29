@@ -19,7 +19,7 @@ I'm a CS student in Barcelona, working as a full stack intern. I build the whole
 - **360+ automated tests** cover the platform.
 - The code is private, so there is no repository to link.
 
-## Projects you can try
+## A project you can try
 
 <a href="https://sodreams.github.io/maratox-scheduler/">
   <picture>
@@ -35,30 +35,6 @@ A clinical trial scheduler. When a scanner breaks down or someone can't come, it
 Team project for bitsxLaMarató 2026. I wrote the coordinator tools, the data importer and the local web interface, in Python and JavaScript.
 
 **[Open the demo](https://sodreams.github.io/maratox-scheduler/)** &nbsp;&nbsp; [View&nbsp;the&nbsp;code](https://github.com/sOdreams/maratox-scheduler)
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://jalaisitu.github.io/Portfolio/">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.webp">
-          <img src="./assets/portfolio-light.webp" width="100%" alt="Home page of my portfolio, with my name beside an ink illustration of a samurai.">
-        </picture>
-      </a>
-      <h3>Portfolio</h3>
-      <p>My case studies in four languages, with light and dark themes and full keyboard navigation. Built with React and Vite.</p>
-      <p><b><a href="https://jalaisitu.github.io/Portfolio/">Open the site</a></b> &nbsp;&nbsp; <a href="https://github.com/jalaisitu/Portfolio">View&nbsp;the&nbsp;code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://jalaisitu.github.io/image-classifier-tensorflowjs/">
-        <img src="./assets/classifier.webp" width="100%" alt="Image Classifier page, with a form to choose a photo and classify it.">
-      </a>
-      <h3>Image Classifier</h3>
-      <p>Pick a photo and see what the model thinks it is, and how sure it is. Your image never leaves the browser. Built with JavaScript and Transformers.js.</p>
-      <p><b><a href="https://jalaisitu.github.io/image-classifier-tensorflowjs/">Open the demo</a></b> &nbsp;&nbsp; <a href="https://github.com/jalaisitu/image-classifier-tensorflowjs">View&nbsp;the&nbsp;code</a></p>
-    </td>
-  </tr>
-</table>
 
 ## More from hackathons
 
