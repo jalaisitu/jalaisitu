@@ -2,7 +2,7 @@
 <a href="https://jalaisitu.github.io/Portfolio/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-katana-dark.svg">
-    <img src="./assets/banner-name-light.svg" width="100%" alt="Jalal Hazi Miah. Full stack developer.">
+    <img src="./assets/banner-katana-light.svg" width="100%" alt="Jalal Hazi Miah. Full stack developer.">
   </picture>
 </a>
 </p>
